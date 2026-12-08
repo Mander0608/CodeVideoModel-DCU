@@ -1,0 +1,22 @@
+{
+  "version": "v002",
+  "parent_scene_sha256": "9ade5b30cae439bde92b9aef109c1f117311897db2504a11405b4459bf85738b",
+  "scene_sha256": "5e88116c4a9de970a9e721dd8458d378f7d30181cd175d6b682a01b5d9bb2bf7",
+  "known_objects_unchanged": true,
+  "known_objects_checked": 207,
+  "source_frame_indices": [
+    "96",
+    "192"
+  ],
+  "new_geometry_count": 25,
+  "original_hidden_hotel_loaded": false,
+  "excluded_evidence": [
+    "late coffee-table material drift",
+    "late ceiling-light shape drift"
+  ],
+  "limitations": [
+    "Bed depth/orientation/size are provisional modelling hypotheses from generated RGB and camera poses, not calibrated reconstruction.",
+    "The floor and wall continuation are bounded local support priors. Remaining room space stays unspecified.",
+    "This test combines a memory update with a KV reset; no causal reset-versus-continuous-KV claim is supported."
+  ]
+}

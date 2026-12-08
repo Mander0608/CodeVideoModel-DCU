@@ -1,0 +1,14 @@
+{
+  "exitcode": "0",
+  "completed_chunks": 9,
+  "audit_complete": true,
+  "checked_local_time": "2026-12-08 10:36:53",
+  "run": {
+    "completed": true,
+    "frames": 129,
+    "native_frames": 141,
+    "padding_discarded": 12,
+    "seed": 42,
+    "causal": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "status": "first_closed_loop_complete",
+  "scope": "reception F0-128 generated, reviewed M1 committed, next F128-256 proxy rendered",
+  "unknown_region_completion_tested": false,
+  "frames": {
+    "M0_proxy.mp4": 129,
+    "generated.mp4": 129,
+    "M1_next_proxy.mp4": 129
+  },
+  "geometry_changed": true,
+  "regression": {
+    "approved": true,
+    "metrics": [
+      {
+        "frame": 0,
+        "MAE_255": 0.002413956576554233,
+        "changed_fraction_gt4": 5.619109623015873e-05,
+        "max_error": 103.0
+      },
+      {
+        "frame": 64,
+        "MAE_255": 0.006057658523478836,
+        "changed_fraction_gt4": 0.00011044456845238095,
+        "max_error": 101.0
+      },
+      {
+        "frame": 112,
+        "MAE_255": 0.1706262013268849,
+        "changed_fraction_gt4": 0.00825040302579365,
+        "max_error": 100.0
+      },
+      {
+        "frame": 128,
+        "MAE_255": 0.23941346829530424,
+        "changed_fraction_gt4": 0.01189604259672619,
+        "max_error": 99.0
+      }
+    ],
+    "initial_view_numeric_pass": true,
+    "new_view_material_change_detected": true,
+    "reason": "Inspected four-view comparison and native F128 render. Accepted continuous pale side material and complete side base trim; no floor contamination in new material. First-view change is restricted to tiny edge pixels.",
+    "reviewer": "Codex visual review",
+    "limitations": [
+      "Only four regression viewpoints checked.",
+      "Trim dimensions are inferred; paint includes baked lighting.",
+      "Unknown-region completion has not been tested."
+    ],
+    "memory_sha256": "6ea09cb99b8896a9120f6e8a4a544c112afb924d5931d16742a93e5dd552dfc7"
+  },
+  "videos_sha256": {
+    "M0_proxy.mp4": "94a92935a9d5d8a9ceeff25e54fe01e57bac8a4ffe6a469bd73558622af5bea4",
+    "generated.mp4": "b9f8cfe33e242b7e938959d25d10b37fa32b52da354e1bd1c01600d186c9a782",
+    "M1_next_proxy.mp4": "5d82c7bdf11eb077553267a6eb23b12f7fec66f0b0af875cd43e860a493d4299"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "scope": "synthetic selector I/O and causal index checks only; no model inference",
+  "selected_test_indices": [
+    32,
+    112,
+    144,
+    248,
+    339
+  ],
+  "future_unreadable_frame_ignored": true,
+  "future_anchor_rejected": true,
+  "missing_committed_frame_rejected": true
+}

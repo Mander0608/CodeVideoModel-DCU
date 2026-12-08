@@ -1,0 +1,146 @@
+{
+  "snapshot_at": "2026-12-08T13:20:41+08:00",
+  "scope": "Selected research source and evidence snapshot, not a full runtime or dataset backup",
+  "files": [
+    {
+      "path": "snapshots/reception_pilot/build_complete.py",
+      "source": "Solar-CodeMemo-1377-SCNet1-20261208/build_complete.py",
+      "source_sha256": "7b4c46cd255e067d4ccad7480c714e9b54fe796446a796b82101a4626b3211d3",
+      "export_sha256": "aec2f6ebc57ba5926f833873f4ace4c614f35de82e674bef7f0b2b8d89bb2b93",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "snapshots/reception_pilot/build_memory_from_review.py",
+      "source": "Solar-CodeMemo-1377-SCNet1-20261208/build_memory_from_review.py",
+      "source_sha256": "85dd56ff36d11e721096ea2aad20d913a34158cdb3e0e1bf6a94d4ee2de7deb5",
+      "export_sha256": "6cb556b58ff50bd84a0da3c8a1e0164b170f7ab0e50b64e13de1cc312c7e6e08",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "snapshots/reception_pilot/regress_memory.py",
+      "source": "Solar-CodeMemo-1377-SCNet1-20261208/regress_memory.py",
+      "source_sha256": "f80986080ddfbce9126613db6989ab039d4546e83da2179536e006cd04896491",
+      "export_sha256": "5f989a62067ff8c07cc6b2d12758dd1d8ed06ed6992b2624726780d91e1398fb",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "snapshots/reception_pilot/render_next_round.py",
+      "source": "Solar-CodeMemo-1377-SCNet1-20261208/render_next_round.py",
+      "source_sha256": "08d3a6a216582d74b590cb5cf8a33f93b57a2a3fed2dc7544b44b31d01fa72ae",
+      "export_sha256": "c7f8d8fdd901dc7cc059e2016f48cdfc1aabd6c3ecd094e6c905ebb441ab82e3",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "tools/causal_audit_window.py",
+      "source": "Solar-CodeMemo-1377-SCNet1-20261208/causal_audit_window.py",
+      "source_sha256": "c6c4a89d9bf48a24564d50703068a28ffee2c33d18097065209c6f8b6a79ad51",
+      "export_sha256": "4e3a8b4e0ea40680f3bda30d265f9b7f30b1ac4ce9d7fc63aa2b02e6ce59d650",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "tools/select_keyframes.py",
+      "source": "Hotel-CodeMemo-Online-20261208/select_keyframes.py",
+      "source_sha256": "7be5282bcc75aadd8ddeaed440464a5244f0e025247593698a25e898593dc3a3",
+      "export_sha256": "7be5282bcc75aadd8ddeaed440464a5244f0e025247593698a25e898593dc3a3",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "snapshots/online_scheduler/run_online_segments.py",
+      "source": "DL3DV-Solar-7681-20261208/run_online_segments.py",
+      "source_sha256": "6ff35ee5d73cdab76c01077042e8b3d723ce5e2f6cdaffd163512b6fdb362272",
+      "export_sha256": "6ff35ee5d73cdab76c01077042e8b3d723ce5e2f6cdaffd163512b6fdb362272",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "snapshots/ir_stability/stabilize_long.py",
+      "source": "IR-Stability-20261203/stabilize_long.py",
+      "source_sha256": "5d3f7a08f39047952080f0b7292846f22047ff3355c14786b89cde5c7cc50995",
+      "export_sha256": "5d3f7a08f39047952080f0b7292846f22047ff3355c14786b89cde5c7cc50995",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "snapshots/ir_stability/experiment.py",
+      "source": "IR-Stability-20261203/experiment.py",
+      "source_sha256": "86089090f5b87fa4797d4f94c87dc28a5894230497526961cd21e4b0fbb7e803",
+      "export_sha256": "86089090f5b87fa4797d4f94c87dc28a5894230497526961cd21e4b0fbb7e803",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "evidence/ir_stability_decision.md",
+      "source": "IR-Stability-20261203/FINAL_DECISION.md",
+      "source_sha256": "2ec2147cfc778eaeb692e3f373b3b065065bf469d427249b0039b5a0913de5bf",
+      "export_sha256": "2ec2147cfc778eaeb692e3f373b3b065065bf469d427249b0039b5a0913de5bf",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "evidence/ir_stability_summary.json",
+      "source": "IR-Stability-20261203/final_summary.json",
+      "source_sha256": "d546aea48f10555a21c54e67fcd7ee4f7153a0824717300c66a2036cc3209158",
+      "export_sha256": "bf28c6c078610f2483f91cd50eedb6407b093a6fe7c73ee3e23155f2fb5ec1f3",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "evidence/classroom_window2_result.md",
+      "source": "Classroom-Revisit8-20261107/solar_final_v7_20261128/window2_left_return_20261202/RESULT.md",
+      "source_sha256": "ef32eb31ab2936345e855bbd9971de0bdf181d57f976f17f243c3c992279e5bc",
+      "export_sha256": "323e53bf81bb0df6b64fd860fe671808c13308b87eb3d4f49c40de261bca683e",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "evidence/keyframe_selector_checks.json",
+      "source": "Hotel-CodeMemo-Online-20261208/keyframe_selector_checks.json",
+      "source_sha256": "4a9669eed76860e297ad5fc00288299e1322c5667a21ca817c600f3a83ea8d80",
+      "export_sha256": "58a1f1bec2324b2ea669760553383383c4ee7d1f820e986adea7caba239c0962",
+      "transform": "UTF-8 LF; historical machine paths replaced by placeholders where present"
+    },
+    {
+      "path": "evidence/reception_pilot.json",
+      "source": "Solar-CodeMemo-1377-SCNet1-20261208/closed_loop_pilot_result.json",
+      "source_sha256": "1727b275ca763555656cadc1eaeeb401c2e283e0df01dd206a76ce0eeee47f13",
+      "export_sha256": "0105f83296df00ee08001cfe8868052a14e34d2f0b93a80974fe5a0b8c7679ea",
+      "transform": "Selected evidence fields; runtime paths and endpoints omitted"
+    },
+    {
+      "path": "evidence/earlier_segment_quality.json",
+      "source": "Solar-CodeMemo-1377-SCNet1-20261208/segment0_quality_review.json",
+      "source_sha256": "050f289f7d86bb0bc494597aafc242944106b6d2af5ffb03689de4991f2902c8",
+      "export_sha256": "ac1dd1cdf56d33b2c2b4b5871d845046f611d16f3ed9e646c56b8b37ebe8011c",
+      "transform": "Selected evidence fields; runtime paths and endpoints omitted"
+    },
+    {
+      "path": "evidence/hotel_memory_v002.json",
+      "source": "Hotel-CodeMemo-Online-20261208/memory_update_v002.json",
+      "source_sha256": "368c66e20c034a7a2e5733c233cb84bbe653eaf9a9591efd7f113c30d74e1e93",
+      "export_sha256": "a4b7ac773f6bbb618935f386ce61f5aea05d0e08770db68fc7a3db048ab6d2f5",
+      "transform": "Selected evidence fields; runtime paths and endpoints omitted"
+    },
+    {
+      "path": "evidence/hotel_stage1.json",
+      "source": "Hotel-CodeMemo-Online-20261208/stage1_status_snapshot.json",
+      "source_sha256": "7c54bad12566d134a9d645e1a16ebc452f2950dd5b539c33672d2bb36f7a6291",
+      "export_sha256": "0a8d3c33913c336c6685f3c0613d9773e5d98f8e4b05ef1e418890b611ba95f7",
+      "transform": "Selected evidence fields; runtime paths and endpoints omitted"
+    },
+    {
+      "path": "evidence/hotel_stage2_snapshot.json",
+      "source": "Hotel-CodeMemo-Online-20261208/stage2_status_snapshot.json",
+      "source_sha256": "c2b083c0782ce30112df9ad9cfe7c0e2d27185da29e70182232a9b1efed1c7fa",
+      "export_sha256": "c050d6fc368f87015fd3fbce7f8d43aa1919aadfdb466c48bd9c9acefec31451",
+      "transform": "Selected evidence fields; runtime paths and endpoints omitted"
+    },
+    {
+      "path": "evidence/reception_formal_snapshot.json",
+      "source": "Solar-CodeMemo-1377-SCNet1-20261208/closed_loop_344_reception_00_status.json",
+      "source_sha256": "6dce714871d89987848d73c76f371b3e948b9fe46bae5cc1cc4bde12ff68414a",
+      "export_sha256": "d25ca5bc1ccc7e30f3816c64f8f0c6477fef3287bf2ffe6ae3e7e90e0d7d8d3f",
+      "transform": "Selected evidence fields; runtime paths and endpoints omitted"
+    },
+    {
+      "path": "evidence/reception_pilot_execution.json",
+      "source": "Solar-CodeMemo-1377-SCNet1-20261208/closed_loop_last_status.json",
+      "source_sha256": "65a894149eafc4110fd222ee19983ea673ac53d2077ff7fdca51f7d455d1e8a2",
+      "export_sha256": "53405955e130609944dd91ab83af1b0db5f9cb824664576a7740760211bc6fef",
+      "transform": "Selected execution audit fields, runtime endpoints omitted"
+    }
+  ]
+}

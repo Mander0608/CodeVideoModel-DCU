@@ -1,0 +1,9 @@
+{
+  "state": "completed_pending_visual_review",
+  "time_shanghai": "2026-12-08T11:06:16.152340+08:00",
+  "frames": 345,
+  "review_frames": 340,
+  "phase": "complete",
+  "chunks_complete": 21,
+  "chunks_total": 21
+}
