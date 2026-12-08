@@ -2,7 +2,7 @@
 
 截至 2026-12-08 的精选归档，补充主仓库的 CVM/DCU 实现。主要包括 Blender 记忆更新、Solar 分段审计和 IR 离线稳定处理。此目录是研究源码与证据快照，不是完整 SolarRenderer 发行版。
 
-- [阶段进展报告](../../docs/PROGRESS_REPORT_20261208_ZH.md) · [排版版 HTML](../../docs/PROGRESS_REPORT_20261208_ZH.html)
+- [阶段进展报告](../../PROGRESS_REPORT.md)
 - [演示材料索引](../../docs/DEMO_INDEX_20261208_ZH.md)
 - [源码与证据哈希清单](source_manifest.json)
 - [功能检查与结果证据](evidence/)
