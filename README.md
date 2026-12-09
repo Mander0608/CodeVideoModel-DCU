@@ -6,6 +6,8 @@ Code Video Model 在海光 DCU / SCNet 上的部署与实验源码：包含 Mini
 
 ## 最新研究进展
 
+2026-12-09：[近期实验图文简报 HTML](docs/EXPERIMENT_BRIEF_20261209.html)，展示三场景 1361 帧重访对照与客厅物体建模修订。图片已内嵌，下载该文件后可直接用浏览器离线打开。
+
 2026-12-08 更新：[Code as Memory 阶段进展报告](PROGRESS_REPORT.md) · [研究源码与测试记录](research/code-as-memory/README.md) · [演示材料索引](docs/DEMO_INDEX_20261208_ZH.md)。已归档接待区短程记忆写回、酒店场景扩展、教室 window=2 往返和 IR 稳定处理结果。完整多轮在线回访与统一量化仍待完成。
 
 新增 `research/code-as-memory/` 为独立研究快照，包含 Solar/Blender 辅助工具与证据，不替代下述 CVM/MiniMax-H3 标准推理入口，也不包含完整 Solar 运行环境或大型实验媒体。
