@@ -1,0 +1,2053 @@
+{
+  "audited_at_utc": "2026-12-09T15:48:28.965290+00:00",
+  "units": "MiB=1048576 bytes; logical file bytes, not filesystem allocated blocks",
+  "source_hashes": {
+    "scripts/generate.py": "cfe2cc3356d44bca0e995d67b0ae7be36c65b6a8fc1c9ff36a339cd7b81104c9",
+    "l3g_world/src/l3g_gen/history.py": "4955a43e406b99026460f71b356d3a95aceae324b42a85dffc1b1593ab3798bb",
+    "l3g_world/src/l3g_gen/model.py": "7e34a42147c7feef5f13ecfaab91909a752a6f8681f11865870b8669addf59e1",
+    "l3g_world/src/l3g_mem/runtime.py": "c14ce775cea916a814999eb93fdb6d1b920d59f0f537d602c8be8503f9125763",
+    "l3g_world/src/l3g_mem/components/update/causal_memory.py": "387ef9257f859f6a36309fdc71faf93ba917a4fa78432e2a6c447bde4c86ef3b",
+    "l3g_world/src/l3g_mem/components/update/refinement.py": "fc679ebfb2146b242abd5f2abc86b06fe65e5af07ace6295208e5830085132cc",
+    "l3g_world/src/l3g_mem/components/update/retrieval.py": "d2adba8329bae714011fe4dface0943ced7364d10ceeca0adca7f282014b228e",
+    "l3g_world/src/l3g_mem/components/latent/lifting.py": "12734136ee38d8b845d6e5d1c44e8ee09a355b91612d8b3658f70118506e5754"
+  },
+  "cases": [
+    {
+      "case": "case_0119",
+      "completed_chunks": 17,
+      "gaussians": 97280,
+      "snapshots": [
+        {
+          "frame": 0,
+          "filename": "000000.npz",
+          "bytes": 1493620,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                10240,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 942080,
+              "zip_member_bytes": 885528
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                10240,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 655360,
+              "zip_member_bytes": 607820
+            }
+          ],
+          "array_bytes": 1597440,
+          "sha256": "dfc303c0a9c8a0d2a5c9e6631546214dd32404eb30a833e2c9e66eb9377ab21a"
+        },
+        {
+          "frame": 80,
+          "filename": "000080.npz",
+          "bytes": 2239100,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                15360,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 1413120,
+              "zip_member_bytes": 1327699
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                15360,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 983040,
+              "zip_member_bytes": 911129
+            }
+          ],
+          "array_bytes": 2396160,
+          "sha256": "4bc6ee12c86b426abf2ee2e351c961278b7f36c613e0c089f9b2d764f2a232e5"
+        },
+        {
+          "frame": 160,
+          "filename": "000160.npz",
+          "bytes": 2985450,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                20480,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 1884160,
+              "zip_member_bytes": 1770727
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                20480,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 1310720,
+              "zip_member_bytes": 1214451
+            }
+          ],
+          "array_bytes": 3194880,
+          "sha256": "0766ca86f894c4b658b8f3e12cc49e8549f2792355331f33b196682d84cb205c"
+        },
+        {
+          "frame": 240,
+          "filename": "000240.npz",
+          "bytes": 3732358,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                25600,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 2355200,
+              "zip_member_bytes": 2213914
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                25600,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 1638400,
+              "zip_member_bytes": 1518172
+            }
+          ],
+          "array_bytes": 3993600,
+          "sha256": "1aa4fa2f44c01210e15c52cb40d84b91653fdb13186bccf35ed265d314da5ee8"
+        },
+        {
+          "frame": 320,
+          "filename": "000320.npz",
+          "bytes": 4479197,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                30720,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 2826240,
+              "zip_member_bytes": 2657372
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                30720,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 1966080,
+              "zip_member_bytes": 1821553
+            }
+          ],
+          "array_bytes": 4792320,
+          "sha256": "08fe14421ad042d2866fcd6ef61d9f9cf0de67ab6c7e33d96b50fbcbda66ced3"
+        },
+        {
+          "frame": 400,
+          "filename": "000400.npz",
+          "bytes": 5224636,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                35840,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 3297280,
+              "zip_member_bytes": 3098841
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                35840,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 2293760,
+              "zip_member_bytes": 2125523
+            }
+          ],
+          "array_bytes": 5591040,
+          "sha256": "2859f453c6ee6d6c7d2e8ec74d83ff597f13dd969443154b2895c12542d4f1c0"
+        },
+        {
+          "frame": 480,
+          "filename": "000480.npz",
+          "bytes": 5971848,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                40960,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 3768320,
+              "zip_member_bytes": 3542758
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                40960,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 2621440,
+              "zip_member_bytes": 2428818
+            }
+          ],
+          "array_bytes": 6389760,
+          "sha256": "8366b91604673d03eca4c9ee16d740d04d7109a8ffad2729233b2d2ce2c978c5"
+        },
+        {
+          "frame": 560,
+          "filename": "000560.npz",
+          "bytes": 6717782,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                46080,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 4239360,
+              "zip_member_bytes": 3985012
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                46080,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 2949120,
+              "zip_member_bytes": 2732498
+            }
+          ],
+          "array_bytes": 7188480,
+          "sha256": "ca39e889638f3896b9b1091e0878f8656c6ed5eb2ca9b8badd479b63b48a8b1e"
+        },
+        {
+          "frame": 640,
+          "filename": "000640.npz",
+          "bytes": 7464616,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                51200,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 4710400,
+              "zip_member_bytes": 4428215
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                51200,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 3276800,
+              "zip_member_bytes": 3036129
+            }
+          ],
+          "array_bytes": 7987200,
+          "sha256": "17250c0ad9f0dab2471480f450535b95e10701991833cb09fd5f56f1a5a3bc4f"
+        },
+        {
+          "frame": 720,
+          "filename": "000720.npz",
+          "bytes": 8212269,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                56320,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 5181440,
+              "zip_member_bytes": 4871979
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                56320,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 3604480,
+              "zip_member_bytes": 3340018
+            }
+          ],
+          "array_bytes": 8785920,
+          "sha256": "fcee0d1e88a6074e3bbdaa39e02ccd0fbcf378e1c0e8fae1e02bda17d31dcf69"
+        },
+        {
+          "frame": 800,
+          "filename": "000800.npz",
+          "bytes": 8959497,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                61440,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 5652480,
+              "zip_member_bytes": 5315847
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                61440,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 3932160,
+              "zip_member_bytes": 3643378
+            }
+          ],
+          "array_bytes": 9584640,
+          "sha256": "fb018d378463e4e7300aca998c020bdf3e859e4c4b1ddfa00d0db107783125d8"
+        },
+        {
+          "frame": 880,
+          "filename": "000880.npz",
+          "bytes": 9706617,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                66560,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 6123520,
+              "zip_member_bytes": 5759717
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                66560,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 4259840,
+              "zip_member_bytes": 3946628
+            }
+          ],
+          "array_bytes": 10383360,
+          "sha256": "947a5d29c19303287f7ffc21a15e90fff88742d793ff10f53196eb43886db158"
+        },
+        {
+          "frame": 960,
+          "filename": "000960.npz",
+          "bytes": 10453348,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                71680,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 6594560,
+              "zip_member_bytes": 6202741
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                71680,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 4587520,
+              "zip_member_bytes": 4250335
+            }
+          ],
+          "array_bytes": 11182080,
+          "sha256": "065037ef0a73e16584256e0599d339ca9391f5e83269667881aa7e1f044f3ff2"
+        },
+        {
+          "frame": 1040,
+          "filename": "001040.npz",
+          "bytes": 11199434,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                76800,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 7065600,
+              "zip_member_bytes": 6645081
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                76800,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 4915200,
+              "zip_member_bytes": 4554081
+            }
+          ],
+          "array_bytes": 11980800,
+          "sha256": "7a48eb2b3817a6283673145eacf604e6d4fd0ecd104738a0a48240fbd268f59c"
+        },
+        {
+          "frame": 1120,
+          "filename": "001120.npz",
+          "bytes": 11943829,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                81920,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 7536640,
+              "zip_member_bytes": 7087399
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                81920,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 5242880,
+              "zip_member_bytes": 4856158
+            }
+          ],
+          "array_bytes": 12779520,
+          "sha256": "e6616645f608e4de38f1f279412717c4d87fa25631141566fd63718b7b23462f"
+        },
+        {
+          "frame": 1200,
+          "filename": "001200.npz",
+          "bytes": 12691371,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                87040,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 8007680,
+              "zip_member_bytes": 7531551
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                87040,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 5570560,
+              "zip_member_bytes": 5159548
+            }
+          ],
+          "array_bytes": 13578240,
+          "sha256": "c7975e9897b4e3f190dbfc10f6bef92dd3b67f87eac9782a513d426aafe1ee27"
+        },
+        {
+          "frame": 1280,
+          "filename": "001280.npz",
+          "bytes": 13437969,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                92160,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 8478720,
+              "zip_member_bytes": 7974713
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                92160,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 5898240,
+              "zip_member_bytes": 5462984
+            }
+          ],
+          "array_bytes": 14376960,
+          "sha256": "7b3167ec38d5c6102ce607543c57c13d2b2eb4bd8f362efd647995759dbaa87b"
+        },
+        {
+          "frame": 1360,
+          "filename": "001360.npz",
+          "bytes": 14185225,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                97280,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 8949760,
+              "zip_member_bytes": 8417840
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                97280,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 6225920,
+              "zip_member_bytes": 5767113
+            }
+          ],
+          "array_bytes": 15175680,
+          "sha256": "0e13077c7d949d2bfe9ec21bd580166ec680321fa8f81f0edfcb0f1c65f948b2"
+        }
+      ],
+      "archive_bytes": 141098166,
+      "final_snapshot_bytes": 14185225,
+      "final_array_bytes": 15175680,
+      "input_files": [
+        {
+          "file": "input.png",
+          "bytes": 544515,
+          "sha256": "0b4c40712efd76c23d9f65fa3d43af476054cedd53f1c545b0383dfb1ec5e1dc"
+        },
+        {
+          "file": "cameras.npz",
+          "bytes": 131402,
+          "sha256": "876e568c5361443a8acc9c5a721911a2fe1828dc5f84d727a6f416514c7c6be5"
+        },
+        {
+          "file": "prompt.txt",
+          "bytes": 1248,
+          "sha256": "f9f2f702e20251d1cb57974947a67ddffd1061f1bab8d6518ab63bb9f68c63c9"
+        }
+      ],
+      "input_file_bytes": 677165,
+      "output_video_bytes": 18228534,
+      "process_peak_gpu_allocated_gib": 38.971275329589844
+    },
+    {
+      "case": "case_0178",
+      "completed_chunks": 17,
+      "gaussians": 97280,
+      "snapshots": [
+        {
+          "frame": 0,
+          "filename": "000000.npz",
+          "bytes": 1492834,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                10240,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 942080,
+              "zip_member_bytes": 884857
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                10240,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 655360,
+              "zip_member_bytes": 607705
+            }
+          ],
+          "array_bytes": 1597440,
+          "sha256": "3d06a2076f9313b1d62f8585fd3b3d80ff1d991b4200be79395ebe575f75f4a7"
+        },
+        {
+          "frame": 80,
+          "filename": "000080.npz",
+          "bytes": 2237544,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                15360,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 1413120,
+              "zip_member_bytes": 1326918
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                15360,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 983040,
+              "zip_member_bytes": 910354
+            }
+          ],
+          "array_bytes": 2396160,
+          "sha256": "fb1aaf9c13579eb86f4dc7971b5cd786017ac0e0ea88680b5491084137b3ad94"
+        },
+        {
+          "frame": 160,
+          "filename": "000160.npz",
+          "bytes": 2982507,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                20480,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 1884160,
+              "zip_member_bytes": 1768647
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                20480,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 1310720,
+              "zip_member_bytes": 1213588
+            }
+          ],
+          "array_bytes": 3194880,
+          "sha256": "ac0f72e87d6c0a0cd1ec7de745510187fc74c65db6693f580ee5ac5af50fb735"
+        },
+        {
+          "frame": 240,
+          "filename": "000240.npz",
+          "bytes": 3729366,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                25600,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 2355200,
+              "zip_member_bytes": 2212093
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                25600,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 1638400,
+              "zip_member_bytes": 1517001
+            }
+          ],
+          "array_bytes": 3993600,
+          "sha256": "2bb6ce0019635630e1326f6e1a71989ffc7f147fb6e23c9a9fcc4cc87b207933"
+        },
+        {
+          "frame": 320,
+          "filename": "000320.npz",
+          "bytes": 4476007,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                30720,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 2826240,
+              "zip_member_bytes": 2655329
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                30720,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 1966080,
+              "zip_member_bytes": 1820406
+            }
+          ],
+          "array_bytes": 4792320,
+          "sha256": "22bce920135d4219b262c1a070df87befad9cc80747cfda74f7d9496c6b9e31a"
+        },
+        {
+          "frame": 400,
+          "filename": "000400.npz",
+          "bytes": 5222753,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                35840,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 3297280,
+              "zip_member_bytes": 3097882
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                35840,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 2293760,
+              "zip_member_bytes": 2124599
+            }
+          ],
+          "array_bytes": 5591040,
+          "sha256": "0b2f693fa8c5c021f2f8218838e7007b3b70308d4bc89f8ee0c7e24189f48d82"
+        },
+        {
+          "frame": 480,
+          "filename": "000480.npz",
+          "bytes": 5968137,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                40960,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 3768320,
+              "zip_member_bytes": 3539882
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                40960,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 2621440,
+              "zip_member_bytes": 2427983
+            }
+          ],
+          "array_bytes": 6389760,
+          "sha256": "ae1e6045c5852f6d0228297f8b1dce36e0b632fce34f97577e401ce0fbd41e66"
+        },
+        {
+          "frame": 560,
+          "filename": "000560.npz",
+          "bytes": 6714358,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                46080,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 4239360,
+              "zip_member_bytes": 3982366
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                46080,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 2949120,
+              "zip_member_bytes": 2731720
+            }
+          ],
+          "array_bytes": 7188480,
+          "sha256": "6cbf23a442b2667c4fe590fb01d33124c8243931ee17be0ae32f103d94ebd9f0"
+        },
+        {
+          "frame": 640,
+          "filename": "000640.npz",
+          "bytes": 7460946,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                51200,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 4710400,
+              "zip_member_bytes": 4425273
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                51200,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 3276800,
+              "zip_member_bytes": 3035401
+            }
+          ],
+          "array_bytes": 7987200,
+          "sha256": "1e89962b7cf23c063e1587a3854f85474b3aa9b88fb4fc923a1faf7bb4b8ad26"
+        },
+        {
+          "frame": 720,
+          "filename": "000720.npz",
+          "bytes": 8207181,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                56320,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 5181440,
+              "zip_member_bytes": 4868240
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                56320,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 3604480,
+              "zip_member_bytes": 3338669
+            }
+          ],
+          "array_bytes": 8785920,
+          "sha256": "d0e1debae33a69926a838596eb86f4aceae033af730fee8c0b88034cf0353163"
+        },
+        {
+          "frame": 800,
+          "filename": "000800.npz",
+          "bytes": 8953666,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                61440,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 5652480,
+              "zip_member_bytes": 5311058
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                61440,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 3932160,
+              "zip_member_bytes": 3642336
+            }
+          ],
+          "array_bytes": 9584640,
+          "sha256": "4958fda6b64cbc82b76e0fc08912a4859f8b54e5f162970812dcb3e4ca9b5ab1"
+        },
+        {
+          "frame": 880,
+          "filename": "000880.npz",
+          "bytes": 9699413,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                66560,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 6123520,
+              "zip_member_bytes": 5752954
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                66560,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 4259840,
+              "zip_member_bytes": 3946187
+            }
+          ],
+          "array_bytes": 10383360,
+          "sha256": "8ecb86bba6dc5f1579da235748c08bbdaea832365285c37d5b3c17ee25ecfe9a"
+        },
+        {
+          "frame": 960,
+          "filename": "000960.npz",
+          "bytes": 10445627,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                71680,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 6594560,
+              "zip_member_bytes": 6195570
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                71680,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 4587520,
+              "zip_member_bytes": 4249785
+            }
+          ],
+          "array_bytes": 11182080,
+          "sha256": "de6eeef7ee328daf00f5b853584ea73fd6ca971e6390b7051342ef00ac948ab7"
+        },
+        {
+          "frame": 1040,
+          "filename": "001040.npz",
+          "bytes": 11191688,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                76800,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 7065600,
+              "zip_member_bytes": 6637673
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                76800,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 4915200,
+              "zip_member_bytes": 4553743
+            }
+          ],
+          "array_bytes": 11980800,
+          "sha256": "f560956221ef6ca648609a2a0b8b51e3a63ed5d89f2487654921355040797f36"
+        },
+        {
+          "frame": 1120,
+          "filename": "001120.npz",
+          "bytes": 11936393,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                81920,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 7536640,
+              "zip_member_bytes": 7078573
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                81920,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 5242880,
+              "zip_member_bytes": 4857548
+            }
+          ],
+          "array_bytes": 12779520,
+          "sha256": "5eb67054800e4c1cf85a3d2d40fa8ee7e31fc833a5c28313d6d4b2740784dc96"
+        },
+        {
+          "frame": 1200,
+          "filename": "001200.npz",
+          "bytes": 12683307,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                87040,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 8007680,
+              "zip_member_bytes": 7521310
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                87040,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 5570560,
+              "zip_member_bytes": 5161725
+            }
+          ],
+          "array_bytes": 13578240,
+          "sha256": "ca50c71901a34d18844d47dac16b970f8b62c6932e4bd94ad59957d8bb190973"
+        },
+        {
+          "frame": 1280,
+          "filename": "001280.npz",
+          "bytes": 13429912,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                92160,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 8478720,
+              "zip_member_bytes": 7964098
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                92160,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 5898240,
+              "zip_member_bytes": 5465542
+            }
+          ],
+          "array_bytes": 14376960,
+          "sha256": "c1aa1dcecbf987eec356c6b4f4a905d8e9125648e93441d97e0ebd42ff8089c3"
+        },
+        {
+          "frame": 1360,
+          "filename": "001360.npz",
+          "bytes": 14176216,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                97280,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 8949760,
+              "zip_member_bytes": 8406657
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                97280,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 6225920,
+              "zip_member_bytes": 5769287
+            }
+          ],
+          "array_bytes": 15175680,
+          "sha256": "a2ffa328766b66166351eec6dc7993725a62752a760800db919c846d942128bc"
+        }
+      ],
+      "archive_bytes": 141007855,
+      "final_snapshot_bytes": 14176216,
+      "final_array_bytes": 15175680,
+      "input_files": [
+        {
+          "file": "input.png",
+          "bytes": 610613,
+          "sha256": "9c5c318277886960666d7aeec2c0e0e15832ae94fbcfdf7c2e46af527c5f61bb"
+        },
+        {
+          "file": "cameras.npz",
+          "bytes": 132386,
+          "sha256": "ea98fd246c356c70db5a0d6bb982a1fe9506695392239a8c532de49e789482bf"
+        },
+        {
+          "file": "prompt.txt",
+          "bytes": 1272,
+          "sha256": "efa38934522c8c1a790e59b26b1506d4073c2f356a68d3a393d6d17cf48b9bd6"
+        }
+      ],
+      "input_file_bytes": 744271,
+      "output_video_bytes": 27009703,
+      "process_peak_gpu_allocated_gib": 38.96809530258179
+    },
+    {
+      "case": "case_0339",
+      "completed_chunks": 17,
+      "gaussians": 97280,
+      "snapshots": [
+        {
+          "frame": 0,
+          "filename": "000000.npz",
+          "bytes": 1491934,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                10240,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 942080,
+              "zip_member_bytes": 884904
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                10240,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 655360,
+              "zip_member_bytes": 606758
+            }
+          ],
+          "array_bytes": 1597440,
+          "sha256": "a005420aed61d6750aeaa33a8e664cb86d8074fb377eb5b479d8d473f08bfb44"
+        },
+        {
+          "frame": 80,
+          "filename": "000080.npz",
+          "bytes": 2236624,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                15360,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 1413120,
+              "zip_member_bytes": 1326797
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                15360,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 983040,
+              "zip_member_bytes": 909555
+            }
+          ],
+          "array_bytes": 2396160,
+          "sha256": "4c6a951927a33e0f33161e8d7e1065a4e7fb0fe7378b9575b40a8ba3c47fb051"
+        },
+        {
+          "frame": 160,
+          "filename": "000160.npz",
+          "bytes": 2981483,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                20480,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 1884160,
+              "zip_member_bytes": 1768215
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                20480,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 1310720,
+              "zip_member_bytes": 1212996
+            }
+          ],
+          "array_bytes": 3194880,
+          "sha256": "6adc427b263cf2fd4c1517fdb077f127ba61e2192d7f51ff3cfdb6fb92d07ee4"
+        },
+        {
+          "frame": 240,
+          "filename": "000240.npz",
+          "bytes": 3719539,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                25600,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 2355200,
+              "zip_member_bytes": 2205135
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                25600,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 1638400,
+              "zip_member_bytes": 1514132
+            }
+          ],
+          "array_bytes": 3993600,
+          "sha256": "afac7d23462f470e8d19c125f5a549ac03a2422428a59fcb2da95f6644f64840"
+        },
+        {
+          "frame": 320,
+          "filename": "000320.npz",
+          "bytes": 4466347,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                30720,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 2826240,
+              "zip_member_bytes": 2648627
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                30720,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 1966080,
+              "zip_member_bytes": 1817448
+            }
+          ],
+          "array_bytes": 4792320,
+          "sha256": "8cefe2f9e02946c56c9bd85621cdbda48cc148f53d2024c431fb43b48c7a1833"
+        },
+        {
+          "frame": 400,
+          "filename": "000400.npz",
+          "bytes": 5212723,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                35840,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 3297280,
+              "zip_member_bytes": 3091651
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                35840,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 2293760,
+              "zip_member_bytes": 2120800
+            }
+          ],
+          "array_bytes": 5591040,
+          "sha256": "2d64786879c960dd708091ad4d02afac653f06d03baa5f11b2c3acda5cd72dad"
+        },
+        {
+          "frame": 480,
+          "filename": "000480.npz",
+          "bytes": 5959578,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                40960,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 3768320,
+              "zip_member_bytes": 3534918
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                40960,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 2621440,
+              "zip_member_bytes": 2424388
+            }
+          ],
+          "array_bytes": 6389760,
+          "sha256": "76f1340ceb8564f9b9b744f04ca5a5bc05f539747ad1551d681e327477c919e2"
+        },
+        {
+          "frame": 560,
+          "filename": "000560.npz",
+          "bytes": 6706209,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                46080,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 4239360,
+              "zip_member_bytes": 3977645
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                46080,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 2949120,
+              "zip_member_bytes": 2728292
+            }
+          ],
+          "array_bytes": 7188480,
+          "sha256": "f3113cd104ebc97e0e01355e1151f51c879cdb08b195e6a3ca6e4b5d2599a94f"
+        },
+        {
+          "frame": 640,
+          "filename": "000640.npz",
+          "bytes": 7452826,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                51200,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 4710400,
+              "zip_member_bytes": 4420544
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                51200,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 3276800,
+              "zip_member_bytes": 3032010
+            }
+          ],
+          "array_bytes": 7987200,
+          "sha256": "0279bf79a62a690677cab7c3b612b7bcb46fa835a9dec4544758597624a1e0ca"
+        },
+        {
+          "frame": 720,
+          "filename": "000720.npz",
+          "bytes": 8199977,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                56320,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 5181440,
+              "zip_member_bytes": 4863911
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                56320,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 3604480,
+              "zip_member_bytes": 3335794
+            }
+          ],
+          "array_bytes": 8785920,
+          "sha256": "912a94c6aacabe2b3de741c3c2a81eb937e58ef808635a2e06beec0cb7e263c3"
+        },
+        {
+          "frame": 800,
+          "filename": "000800.npz",
+          "bytes": 8941836,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                61440,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 5652480,
+              "zip_member_bytes": 5304057
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                61440,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 3932160,
+              "zip_member_bytes": 3637507
+            }
+          ],
+          "array_bytes": 9584640,
+          "sha256": "f2838d352905025621cb8417e0a0a9bea1589836265ee7f6d6d7bba7a220a8ce"
+        },
+        {
+          "frame": 880,
+          "filename": "000880.npz",
+          "bytes": 9688211,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                66560,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 6123520,
+              "zip_member_bytes": 5746631
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                66560,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 4259840,
+              "zip_member_bytes": 3941308
+            }
+          ],
+          "array_bytes": 10383360,
+          "sha256": "5271fd623857c5f2bf848ccf825b4f4515f2e5d1cc66410f7f66fe932d255e9d"
+        },
+        {
+          "frame": 960,
+          "filename": "000960.npz",
+          "bytes": 10433938,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                71680,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 6594560,
+              "zip_member_bytes": 6188630
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                71680,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 4587520,
+              "zip_member_bytes": 4245036
+            }
+          ],
+          "array_bytes": 11182080,
+          "sha256": "3090cd217a81b7db70c64e6f4e3c85a14592c632b287f6ead361b3e935008dbe"
+        },
+        {
+          "frame": 1040,
+          "filename": "001040.npz",
+          "bytes": 11180117,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                76800,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 7065600,
+              "zip_member_bytes": 6631095
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                76800,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 4915200,
+              "zip_member_bytes": 4548750
+            }
+          ],
+          "array_bytes": 11980800,
+          "sha256": "522c2f36a8113c04ed02d28fd2761094485b5ae6f848986ed4f598b8e7897115"
+        },
+        {
+          "frame": 1120,
+          "filename": "001120.npz",
+          "bytes": 11926191,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                81920,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 7536640,
+              "zip_member_bytes": 7073345
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                81920,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 5242880,
+              "zip_member_bytes": 4852574
+            }
+          ],
+          "array_bytes": 12779520,
+          "sha256": "c6afefca39bfe3fe21f77a2167ab6b282181ca7424c14cb78a455444c3742899"
+        },
+        {
+          "frame": 1200,
+          "filename": "001200.npz",
+          "bytes": 12671316,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                87040,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 8007680,
+              "zip_member_bytes": 7514948
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                87040,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 5570560,
+              "zip_member_bytes": 5156096
+            }
+          ],
+          "array_bytes": 13578240,
+          "sha256": "ae4d9033a2b756080dccf5a81185b4e0c51449ecaf5c7846ad22fe5a8806e580"
+        },
+        {
+          "frame": 1280,
+          "filename": "001280.npz",
+          "bytes": 13416968,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                92160,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 8478720,
+              "zip_member_bytes": 7956900
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                92160,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 5898240,
+              "zip_member_bytes": 5459796
+            }
+          ],
+          "array_bytes": 14376960,
+          "sha256": "6fd1fb11483764118cd56ef3ad378e3de9f329dea93c653cf231165a3e2370c5"
+        },
+        {
+          "frame": 1360,
+          "filename": "001360.npz",
+          "bytes": 14162464,
+          "arrays": [
+            {
+              "name": "gaussians.npy",
+              "shape": [
+                1,
+                97280,
+                23
+              ],
+              "dtype": "float32",
+              "array_bytes": 8949760,
+              "zip_member_bytes": 8398394
+            },
+            {
+              "name": "vae_features.npy",
+              "shape": [
+                1,
+                97280,
+                16
+              ],
+              "dtype": "float32",
+              "array_bytes": 6225920,
+              "zip_member_bytes": 5763798
+            }
+          ],
+          "array_bytes": 15175680,
+          "sha256": "38101fe0d7a14c8697aac91451bb9aabc397a511728ac7407dac1f2becce648c"
+        }
+      ],
+      "archive_bytes": 140848281,
+      "final_snapshot_bytes": 14162464,
+      "final_array_bytes": 15175680,
+      "input_files": [
+        {
+          "file": "input.png",
+          "bytes": 555163,
+          "sha256": "1da7233ac851035bc41e4e1320b8a03c91d548d8077d5aea813e8f3189661a54"
+        },
+        {
+          "file": "cameras.npz",
+          "bytes": 132251,
+          "sha256": "ed838bf680f7037d076f669404201548d7c597ef6554ab069efdf71b8fba42cc"
+        },
+        {
+          "file": "prompt.txt",
+          "bytes": 1296,
+          "sha256": "55384eaf55e4cdb60d93afe2c935dfc646e82cfc527e8198ca0425a534b0e261"
+        }
+      ],
+      "input_file_bytes": 688710,
+      "output_video_bytes": 18309271,
+      "process_peak_gpu_allocated_gib": 38.97013187408447
+    }
+  ],
+  "history_reconstruction": {
+    "kind": "CPU reconstruction from installed source with synthetic FP32 values; not live process measurement",
+    "latent_shape_per_frame": [
+      16,
+      60,
+      104
+    ],
+    "dtype": "float32",
+    "curve": [
+      {
+        "chunk": 1,
+        "frame": 80,
+        "entries": 21,
+        "logical_latent_bytes": 8386560,
+        "unique_backing_storage_bytes": 8386560,
+        "metadata_array_bytes": 4200
+      },
+      {
+        "chunk": 2,
+        "frame": 160,
+        "entries": 41,
+        "logical_latent_bytes": 16373760,
+        "unique_backing_storage_bytes": 16773120,
+        "metadata_array_bytes": 8200
+      },
+      {
+        "chunk": 3,
+        "frame": 240,
+        "entries": 61,
+        "logical_latent_bytes": 24360960,
+        "unique_backing_storage_bytes": 25159680,
+        "metadata_array_bytes": 12200
+      },
+      {
+        "chunk": 4,
+        "frame": 320,
+        "entries": 81,
+        "logical_latent_bytes": 32348160,
+        "unique_backing_storage_bytes": 33546240,
+        "metadata_array_bytes": 16200
+      },
+      {
+        "chunk": 5,
+        "frame": 400,
+        "entries": 101,
+        "logical_latent_bytes": 40335360,
+        "unique_backing_storage_bytes": 41932800,
+        "metadata_array_bytes": 20200
+      },
+      {
+        "chunk": 6,
+        "frame": 480,
+        "entries": 121,
+        "logical_latent_bytes": 48322560,
+        "unique_backing_storage_bytes": 50319360,
+        "metadata_array_bytes": 24200
+      },
+      {
+        "chunk": 7,
+        "frame": 560,
+        "entries": 141,
+        "logical_latent_bytes": 56309760,
+        "unique_backing_storage_bytes": 58705920,
+        "metadata_array_bytes": 28200
+      },
+      {
+        "chunk": 8,
+        "frame": 640,
+        "entries": 161,
+        "logical_latent_bytes": 64296960,
+        "unique_backing_storage_bytes": 67092480,
+        "metadata_array_bytes": 32200
+      },
+      {
+        "chunk": 9,
+        "frame": 720,
+        "entries": 181,
+        "logical_latent_bytes": 72284160,
+        "unique_backing_storage_bytes": 75479040,
+        "metadata_array_bytes": 36200
+      },
+      {
+        "chunk": 10,
+        "frame": 800,
+        "entries": 201,
+        "logical_latent_bytes": 80271360,
+        "unique_backing_storage_bytes": 83865600,
+        "metadata_array_bytes": 40200
+      },
+      {
+        "chunk": 11,
+        "frame": 880,
+        "entries": 221,
+        "logical_latent_bytes": 88258560,
+        "unique_backing_storage_bytes": 92252160,
+        "metadata_array_bytes": 44200
+      },
+      {
+        "chunk": 12,
+        "frame": 960,
+        "entries": 241,
+        "logical_latent_bytes": 96245760,
+        "unique_backing_storage_bytes": 100638720,
+        "metadata_array_bytes": 48200
+      },
+      {
+        "chunk": 13,
+        "frame": 1040,
+        "entries": 261,
+        "logical_latent_bytes": 104232960,
+        "unique_backing_storage_bytes": 109025280,
+        "metadata_array_bytes": 52200
+      },
+      {
+        "chunk": 14,
+        "frame": 1120,
+        "entries": 281,
+        "logical_latent_bytes": 112220160,
+        "unique_backing_storage_bytes": 117411840,
+        "metadata_array_bytes": 56200
+      },
+      {
+        "chunk": 15,
+        "frame": 1200,
+        "entries": 301,
+        "logical_latent_bytes": 120207360,
+        "unique_backing_storage_bytes": 125798400,
+        "metadata_array_bytes": 60200
+      },
+      {
+        "chunk": 16,
+        "frame": 1280,
+        "entries": 321,
+        "logical_latent_bytes": 128194560,
+        "unique_backing_storage_bytes": 134184960,
+        "metadata_array_bytes": 64200
+      },
+      {
+        "chunk": 17,
+        "frame": 1360,
+        "entries": 341,
+        "logical_latent_bytes": 136181760,
+        "unique_backing_storage_bytes": 142571520,
+        "metadata_array_bytes": 68200
+      }
+    ],
+    "final": {
+      "chunk": 17,
+      "frame": 1360,
+      "entries": 341,
+      "logical_latent_bytes": 136181760,
+      "unique_backing_storage_bytes": 142571520,
+      "metadata_array_bytes": 68200
+    },
+    "notes": [
+      "Each frame is a view retaining its chunk backing storage. Deduplicated storage counts 17 chunks of 21 latent frames, while dictionary has 341 unique frame keys.",
+      "Excludes Python object overhead, allocator overhead, first-frame latent, boundary anchor, text context and other temporary or persistent tensors.",
+      "Gaussian memory save() exports only gaussians and vae_features; it omits temporal KV, parent indices and learned parent-token state."
+    ]
+  },
+  "code_memory_files": [
+    {
+      "case": "case_0119",
+      "stage4_manifest_memory_hash_matches": true,
+      "memory_m2_bytes": 8845,
+      "records": 21,
+      "external_texture_assets_in_scene_representation": 0,
+      "evidence": "Memory file contains only literal assignments; renderer creates flat-color materials without loading image textures.",
+      "files": [
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/code_memory/case_0119/memory_m2.py",
+          "bytes": 8845,
+          "sha256": "b19c8d016fca5d043b6e348fb222dac5bd12a4c9614fd562e0e43d86aa5a8495"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/render_code_memory.py",
+          "bytes": 4648,
+          "sha256": "2f9c861243e82cdac8dc9dd401e1c8e150fce6928d4547ba1bc05976a3d912d9"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/inputs/case_0119/cameras.npz",
+          "bytes": 74690,
+          "sha256": "a36596a3f7a25ba2d513eee41028f46cf70dd50a255fa1088657fb6dcd7433af"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/code_memory/case_0119/stage4/first.png",
+          "bytes": 1810083,
+          "sha256": "317c16ef5bc27b78a244569e6255369dcaa94f5c8213fde2b18eae40d015bded"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/code_memory/case_0119/stage4/prompt.txt",
+          "bytes": 3663,
+          "sha256": "cd14d35089c088e519779fc6016f77870310b88014cf0e8d29c55ef8d55f2a11"
+        }
+      ],
+      "selected_render_and_stage4_input_bytes": 1901929,
+      "scope": "M2 code is scene representation only. Selected input subtotal is not full system memory or a resumable checkpoint. Excludes model weights, inference KV, in-process tensors, agent state, evidence/history archives, proxy frames and video."
+    },
+    {
+      "case": "case_0178",
+      "stage4_manifest_memory_hash_matches": true,
+      "memory_m2_bytes": 10676,
+      "records": 33,
+      "external_texture_assets_in_scene_representation": 0,
+      "evidence": "Memory file contains only literal assignments; renderer creates flat-color materials without loading image textures.",
+      "files": [
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/code_memory/case_0178/memory_m2.py",
+          "bytes": 10676,
+          "sha256": "b192ec790fbd94c451d4a28dd2c5df60de90e714269d311930212c007ed185b9"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/render_code_memory.py",
+          "bytes": 4648,
+          "sha256": "2f9c861243e82cdac8dc9dd401e1c8e150fce6928d4547ba1bc05976a3d912d9"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/inputs/case_0178/cameras.npz",
+          "bytes": 75481,
+          "sha256": "18e9ed86494f2f69a5e13bb865ca1757204fff7672df1da07afa469883ab2727"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/code_memory/case_0178/stage4/first.png",
+          "bytes": 1532645,
+          "sha256": "b653aaaaa7f2b124aa4454d62845d799f459e462f8bb09879734c72629da8a42"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/code_memory/case_0178/stage4/prompt.txt",
+          "bytes": 3687,
+          "sha256": "7b6652a7d1624942d7e5f0084740e89ada1a2e1068d6e134bd517538a7504520"
+        }
+      ],
+      "selected_render_and_stage4_input_bytes": 1627137,
+      "scope": "M2 code is scene representation only. Selected input subtotal is not full system memory or a resumable checkpoint. Excludes model weights, inference KV, in-process tensors, agent state, evidence/history archives, proxy frames and video."
+    },
+    {
+      "case": "case_0339",
+      "stage4_manifest_memory_hash_matches": true,
+      "memory_m2_bytes": 6369,
+      "records": 18,
+      "external_texture_assets_in_scene_representation": 0,
+      "evidence": "Memory file contains only literal assignments; renderer creates flat-color materials without loading image textures.",
+      "files": [
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/code_memory/case_0339/memory_m2.py",
+          "bytes": 6369,
+          "sha256": "9d1c6312a6ca674cd9fd4704512b397088a5535dfb31a7cf2b02972b19654f2b"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/render_code_memory.py",
+          "bytes": 4648,
+          "sha256": "2f9c861243e82cdac8dc9dd401e1c8e150fce6928d4547ba1bc05976a3d912d9"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/inputs/case_0339/cameras.npz",
+          "bytes": 75440,
+          "sha256": "9fdd1d874683da6ad63dc41dd668c653c93228e0ff0a0f05f1da626480c0f1ee"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/code_memory/case_0339/stage4/first.png",
+          "bytes": 1628554,
+          "sha256": "69a233ab0fd719476b95718ab31b053fb1ed22957ae657779f4445a83302888e"
+        },
+        {
+          "file": "Orbia-SmallArc-20261209/arc1361/code_memory/case_0339/stage4/prompt.txt",
+          "bytes": 3711,
+          "sha256": "609118bcce58db73727937a71d95ffaf795f6552867d73fe2e52e70633646f2f"
+        }
+      ],
+      "selected_render_and_stage4_input_bytes": 1718722,
+      "scope": "M2 code is scene representation only. Selected input subtotal is not full system memory or a resumable checkpoint. Excludes model weights, inference KV, in-process tensors, agent state, evidence/history archives, proxy frames and video."
+    }
+  ]
+}

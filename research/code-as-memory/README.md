@@ -6,6 +6,7 @@
 - [演示材料索引](../../docs/DEMO_INDEX_20261208_ZH.md)
 - [源码与证据哈希清单](source_manifest.json)
 - [功能检查与结果证据](evidence/)
+- [L3G 存储核验](../../docs/L3G_STORAGE_20261209_ZH.md)：最终表示文件、历史快照归档和额外运行态分别计量。
 
 ## 目录与可执行范围
 
